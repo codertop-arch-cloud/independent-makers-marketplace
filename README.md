@@ -5,7 +5,6 @@ Cumulative Spring Boot REST API for managing seller profiles (`SellerProfile`) a
 ## Lab Documentation
 
 - [Lab 02 — Core Entities, DTOs, Services & REST APIs](docs/LAB02.md)
-- Lab 03 — Upcoming (`docs/LAB03.md` not yet created)
 
 ---
 
