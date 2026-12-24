@@ -1,18 +1,20 @@
 # Independent Makers Marketplace
 
-A Spring Boot application for managing a directory of independent makers and their catalog of handmade products, backed by PostgreSQL and Spring Data JPA. This repository evolves incrementally across Spring Boot labs, with each lab documented separately under [`docs/`](docs/).
+Cumulative Spring Boot REST API for managing seller profiles (`SellerProfile`) and product listings (`Product`), backed by PostgreSQL and Spring Data JPA. Each lab is documented separately under [`docs/`](docs/).
+
+## Lab Documentation
+
+- [Lab 02 — Core Entities, DTOs, Services & REST APIs](docs/LAB02.md)
+- Lab 03 — Upcoming (`docs/LAB03.md` not yet created)
 
 ---
 
 ## Technology Stack & Requirements
 
 - **Java:** 17
-- **Spring Boot:** 4.2.1
-- **Build Tool:** Maven Wrapper (`./mvnw`)
+- **Spring Boot:** 4.2.1 (Spring WebMVC, Spring Data JPA, Jakarta Bean Validation)
 - **Database:** PostgreSQL (`independent_makers_marketplace`)
-- **Persistence:** Spring Data JPA / Hibernate
-- **Validation:** Jakarta Bean Validation
-- **Web Layer:** Spring WebMVC
+- **Build Tool:** Maven Wrapper (`./mvnw`)
 - **Base Package:** `edu.sst.independentmakersmarketplace`
 
 ---
@@ -80,17 +82,6 @@ export DB_PASSWORD="<your-password>"
 # Start the application on http://localhost:8080
 ./mvnw spring-boot:run
 ```
-
----
-
-## Lab Documentation
-
-Each lab has its own standalone document under `docs/`. New labs are added as separate files (for example `docs/LAB03.md`, `docs/LAB04.md`) without modifying or overwriting earlier lab guides.
-
-| Lab | Topic | Documentation | Status |
-| --- | --- | --- | --- |
-| Lab 02 | Core Entities, DTOs, Services & REST APIs | [docs/LAB02.md](docs/LAB02.md) | Completed |
-| Lab 03 | *Upcoming* | `docs/LAB03.md` *(not yet created)* | Upcoming |
 
 ---
 
