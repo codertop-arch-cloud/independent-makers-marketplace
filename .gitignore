@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Environment & Secrets ###
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+
+### macOS ###
+.DS_Store
